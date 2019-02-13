@@ -1,4 +1,13 @@
 ____
-This is my quote block. Quote something nice here, otherwise there is no point in quoting.
+$lang_keygen = array(
+
+'title'	=>	'Генератор ключей DataLife Engine',
+'error_security'	=>	'Введён неверный код безопасности',
+'error_domain_1'	=>	'Пустое значение в поле для домена.',
+'error_domain_2'	=>	'Имя домена содержит недопустимые знаки.',
+'error_version'	=>	'Вы не выбрали из списка версию DataLife Engine.',
+'ok_key'	=>	'Вы успешно пересоздали ключ для версии',
+
+);
 ____
 
