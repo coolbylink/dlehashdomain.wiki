@@ -28,10 +28,9 @@
 
 <b>	case "keygen" :<br />
 		include ENGINE_DIR . '/modules/keygen.php';<br />
-		break;</b><br />
+		break;</b><br /><br />
 </li>
 <li>
-<br />
 Найдите =><br /><br />
 	
 <b>elseif ($do == 'pm') $nam_e = $lang['title_pm'];</b><br /><br />
