@@ -1,0 +1,47 @@
+
+
+<p><b>1. Установка скрипта на сервер</b> </p>
+<ol type="1">
+<li>
+Для начала скопируйте все файлы из папки <b>upload</b> в данном архиве на ваш сервер. 
+</li>
+<li>
+Откройте файл language/Russian/website.lng: <br /><br />
+В самом вверху или в самом низу вставьте: =><br /><br />
+
+<b>	$lang_keygen = array(<br /><br />
+'title'				=>	'Генератор ключей DataLife Engine',<br />
+'error_security'	=>	'Введён неверный код безопасности',<br />
+'error_domain_1'	=>	'Пустое значение в поле для домена.',<br />
+'error_domain_2'	=>	'Имя домена содержит недопустимые знаки.',<br />
+'error_version'		=>	'Вы не выбрали из списка версию DataLife Engine.',<br />
+'ok_key'			=>	'Вы успешно пересоздали ключ для версии',<br /><br />
+);</b><br />
+</li>
+<li>
+Откройте файл engine/engine.php: <br /><br />
+Найдите =><br /><br />
+	
+<b>	case "pm" :<br />
+		include ENGINE_DIR . '/modules/pm.php';<br />
+		break;</b><br /><br />
+		
+Ниже вставьте =><br /><br />
+
+<b>	case "keygen" :<br />
+		include ENGINE_DIR . '/modules/keygen.php';<br />
+		break;</b><br />
+</li>
+
+<li>
+Найдите =><br /><br />
+	
+<b>elseif ($do == 'pm') $nam_e = $lang['title_pm'];</b><br /><br />
+		
+Ниже вставьте =><br /><br />
+
+<b>elseif ($do == 'keygen') $nam_e = $lang_keygen['title'];</b><br />
+</li>
+</ol>
+   
+<p>Установка завершена, переходим по адресу http://yoursite/index.php?do=keygen и радуемся.</p> 
